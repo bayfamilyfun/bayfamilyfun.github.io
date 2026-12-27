@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Bay Family Fun",
+  "short_name": "Bay Family Fun",
+  "description": "מקומות לבילוי עם ילדים באזור המפרץ, לפי המלצות של הקהילה.",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/?ref=home-screen",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#a0d8d3",
+  "background_color": "#fefbf5",
+  "icons": [
+    {"src": "icons/bay-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/bay-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/bay-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/bay-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
