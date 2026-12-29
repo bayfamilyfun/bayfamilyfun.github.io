@@ -101,7 +101,7 @@ def picture(e, photos, have):
         p = next((p for p in live if p[2] > p[3]), live[0])
         return f"{SITE}userphotos/{e['id']}/{p[0]}.jpg", int(p[2]), int(p[3])
     k = icon(e, have)
-    return (f"{SITE}p/img/{k}.png" if k else SITE + "preview.png"), 1200, 630
+    return (f"{SITE}p/img/{k}.png" if k else SITE + "preview-logo.png"), 1200, 630
 
 
 def main():
