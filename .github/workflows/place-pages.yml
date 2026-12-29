@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: '13,43 * * * *'
   workflow_dispatch:
+  # Also right after this file or the program it runs is changed
+  push:
+    branches: [main]
+    paths: [.github/workflows/place-pages.yml, tools/place_pages.py]
 permissions:
   contents: write
   pages: write
