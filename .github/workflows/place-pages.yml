@@ -2,7 +2,8 @@
 name: Place pages
 on:
   schedule:
-    - cron: '13,43 * * * *'
+    # GitHub skips many of these, so it is asked often; a run without news changes nothing
+    - cron: '4,14,24,34,44,54 * * * *'
   workflow_dispatch:
   # Also right after this file or the program it runs is changed
   push:
